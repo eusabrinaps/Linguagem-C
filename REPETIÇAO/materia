@@ -1,0 +1,9 @@
+DO WHILE 
+
+- EXECUTA PRIMEIRO E VEREFICA DEPOIS
+
+DO{
+    <instruções>
+}while (condiçao);
+
+

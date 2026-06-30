@@ -1,0 +1,42 @@
+VARIAVEL COMPOSTA MULTIDIMENSIONAL - FORMADA POR UM CONJUNTO  DE VARIAVEIS (VETOR COM MAIS DE UMA LINHA)
+- NECESSARIO DEFINIR O TAMANHO DAS DIMENSOES
+
+---------------------------------------------------------
+INICIANDO A MATRIZ:
+
+int matriz1 [2][3] = {1, 2, 3, 4, 5, 6};
+
+ATRIBUIÇÃO:
+
+matriz1 [0][2] = 4.3;
+
+------------------------------------------------------------
+ACESSO AOS ELEMENTOS  DE UMA MATRIZ 
+
+LEITURA:
+
+scanf("%f", &mat[0][4]);
+
+IMPRESSÃO:
+
+printf("%2")
+
+----------------------------------------------------------
+PREENCHENDO UMA MATRIZ 
+
+- NECESSARIO DUAS ESTRUTURAS DE REPETIÇÃO
+
+for(i = 0; i < 2; i++){
+    for(j = 0; j <10; j++1){
+        printf("Digite o valor da linha %d e coluna %d: ", i, j);
+        scanf("%f", &mat[i][j]);
+    }
+}
+
+IMPRIMINDO TODOS OS ELEMENTOS DE UMA MATRIZ
+
+ for(i = 0; i <2; i++){
+    for(j = 0; j<10; j++){
+        printf("%.2f", mat[i][j]);
+    }
+ }

@@ -1,0 +1,10 @@
+/*STRUCT AVANÇADO
+
+============================
+TIPOS DE CÓPIA
+===========================
+
+DEEP COPY >> CRIA UMA NOVA AREA DE MEMORIA  COM O MESMO CONTEUDO
+
+SHALLOW COPY >>> COPIA APENAS O ENDEREÇO DO PONTEIRO
+*/

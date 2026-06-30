@@ -1,0 +1,13 @@
+Sintaxe para struct:
+    <tipo> <funçao> (<tipo_struct> <parametro>){}
+
+Sintaxe para vetores/matrizes
+    <tipo> <funçao>(<tipo> <vet>[], int tam){} (tam é uma variavel)
+
+    <tipo> <funçao> (<tipo> <vet> [<tam]){}
+
+    <tipo> <função> (<tipo> *<vet>, int tam){}
+
+    <tipo> <funçao> (<tipo> m[][<tam2>], int tam1){}
+
+    

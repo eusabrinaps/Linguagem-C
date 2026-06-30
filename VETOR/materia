@@ -1,0 +1,55 @@
+VARIAVEL COMPOSTA FORMADA POR UM CONJUNTO DE DE VARIAVEIS IGUAIS.
+ - TODOS COM O MESMO NOME, 
+ - MESMO TIPO DE DADOS, 
+ - ALOCADAS EM SEQUENCIA NA MEMORIA
+
+-----------------------------------------------------
+ DECLARAÇÃO - tipo do vetor <identificador>[tamanho]
+ exemplo sem declarar valores = int vetor[5]; 
+
+ exemplo já com os valores declarados = int vetor[5] = {5, 4, 3, 2, 1};
+
+-------------------------------------------------------------------------
+ ACESSANDO ALGUM ELEMENTO DO VETOR
+
+ - ACESSO FEITO POR MEIO DE INDICES
+ 
+ ATRIBUIÇAÕ = vet[3] = 19 //Na posiçaõ 3 do vetor o valor 3 será alocado
+
+ LEIRTURA = scanf("%d", &vet[3]); // Lê o valor que o usuario quer e aloca no vetor e na posição desejada
+
+ IMPRESSAO = printf("O valor armazenado na terceira posição do vetor é = %d", vet[3]);
+
+ ------------------------------------------------------------------------------
+ PREENCHENDO UM VETOR COM LAÇO DE REPETIÇÃO
+
+ex -
+
+int i =0;
+for(i = 0; i <5; i++){
+    printf("Digite o valor da posição %d", i);
+    scanf("%d", &vet[i]);
+}
+
+ IMPRIMINDO UM VETOR
+
+for(i = 0; i < 5; i++){
+    printf("O valor do vetor na posição %d é %d", i, vet[i]);
+}
+
+---------------------------------------------------------------------------------
+VETOR DE CARACTERES 
+
+char nome[40]; /*armazena um único nome.*/
+
+- LEITURA
+
+gets(nome); /* lê toda a string atéque a tecla Enter seja digitada(inclui espaços em branco). */
+
+- IMPRESSAO
+
+puts(nome); /*Imprime toda a string ate achar um caracter null
+
+
+
+
